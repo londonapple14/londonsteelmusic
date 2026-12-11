@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — London Steel</title>
-<meta name="description" content="About London Steel: NYC singer, songwriter and producer. Husband, future girl dad, and Jesus follower making music about faith, family, and real life.">
+<title>About | London Steel</title>
+<meta name="description" content="About London Steel, a New York City singer, songwriter, and producer. His music comes from losing his brother Mason, and from his faith.">
 <link rel="icon" href="assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -170,11 +170,28 @@
   .about-grid img{width:100%;max-width:340px;border-radius:18px;box-shadow:0 20px 44px rgba(33,26,21,.16)}
   .about-copy p{font-size:17.5px;color:var(--ink-soft);margin-bottom:18px}
   .about-copy p strong{color:var(--ink)}
+  .about-copy a.mason-link{color:var(--bronze-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
   .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
   @media(max-width:640px){.pillars{grid-template-columns:1fr}}
   .pillar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
   .pillar b{display:block;font-family:'Fraunces',serif;font-size:19px;margin-bottom:5px}
   .pillar span{font-size:14px;color:var(--ink-soft)}
+
+  /* Story previews */
+  .story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  @media(max-width:900px){
+    .story-grid{grid-template-columns:1fr;justify-items:center}
+    .story-card{width:min(100%,420px)}
+  }
+  .preview{
+    position:relative;width:100%;aspect-ratio:9/16;border-radius:18px;overflow:hidden;
+    background:#141f0e;border:1px solid rgba(230,200,119,.45);
+    box-shadow:0 18px 40px rgba(33,26,21,.1);
+  }
+  .preview iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .story-card h3{font-family:'Fraunces',serif;font-size:22px;font-weight:600;line-height:1.25;margin-top:14px}
+  .story-card p{color:var(--ink-soft);font-size:15px;font-weight:600;margin-top:6px}
+  .story-card .go-link{display:inline-block;margin-top:12px}
 
   /* Collab / contact */
   .collab{
@@ -277,7 +294,7 @@
   <div class="wrap" style="padding:56px 24px 48px">
     <span class="kicker">London Steel · About</span>
     <h1 style="font-size:clamp(40px,6vw,64px)">A little<br><em>about me</em></h1>
-    <p class="hero-sub">Husband. Future girl dad. A follower of Jesus, making music in New York City.</p>
+    <p class="hero-sub">Grief, faith, and the brother who shaped my sound. Making music in New York City.</p>
   </div>
 </header>
 
@@ -290,16 +307,54 @@
     <div class="about-grid">
       <img src="assets/artist-lg.jpg" alt="London Steel portrait">
       <div class="about-copy">
-        <p><strong>I'm a singer, songwriter, and producer based in New York City.</strong> My music moves between R&amp;B, indie folk, and rap, and it all comes from the same place. My faith. My marriage. Whatever I'm actually walking through.</p>
-        <p>I'm a husband first. My wife and I are expecting our first child, a baby girl, and a lot of what I post is just our real life: trusting God through hard seasons and building a family here in the city.</p>
-        <p>A lot of my early music came out of grief. I lost my brother in a motorcycle accident in 2015, and that loss sits at the core of those first songs. Writing them was how I got through it. You can still hear it in my music now, in how I write about pain and faith and holding on when life hurts.</p>
-        <p>I write and produce every song myself, from the first demo to the final mix.</p>
+        <p><strong>I'm a singer, songwriter, and producer in New York City.</strong> Most of what I write started with losing my older brother, and with the faith I hold now.</p>
+        <p>On October 15, 2015, Mason Storm Apple died in a motorcycle accident. He was 20. I was 15. Mason was not just my older brother. He was my caretaker, and I looked up to him. That year he had been away on a work trip for about six months. It was the longest we had ever been apart, and the loneliest I had ever felt. He had only been home for two weeks when he used the money from that trip to buy a motorcycle, and he crashed off a bridge. You can <a class="mason-link" href="https://crowsneststpete.com/2015/11/03/the-life-of-mason-storm-apple/" target="_blank" rel="noopener noreferrer">read about Mason's life</a>.</p>
+        <p>Before he died, Mason was a DJ. People knew him as DJ Storm. Three nights before the accident, the last song he ever played was "White Iverson" by Post Malone. It might sound like a funny song to remember someone by. I played it on repeat anyway, because it was the last song my brother ever played.</p>
+        <p>I started writing what I was feeling in my notes app. At first they were just raw thoughts. Then they turned into spoken word. After that I put the words over the "White Iverson" instrumental, and I started writing my own songs about Mason and about grief.</p>
+        <p>Grief songs usually live in folk or country, not in rap, pop, or R&amp;B. The music Mason played is what pulled me toward this sound instead. I talk about grief in R&amp;B, rap, and pop, with a lot of influence from Kid Cudi, Kanye West, and Jon Bellion. I still write and produce every song myself, here in New York City. I follow Jesus, and I hope that if you are in the middle of a loss, these songs make you feel a little less alone.</p>
         <div class="pillars">
-          <div class="pillar"><b>Faith</b><span>I follow Jesus, and it shows up in the music.</span></div>
-          <div class="pillar"><b>Family</b><span>Husband, with a baby girl on the way.</span></div>
-          <div class="pillar"><b>The Craft</b><span>I write, perform, and produce every track.</span></div>
+          <div class="pillar"><b>Mason (DJ Storm)</b><span>My older brother, my caretaker, and the reason I started writing music.</span></div>
+          <div class="pillar"><b>The Sound</b><span>Grief told through R&amp;B, rap, and pop. Influenced by Kid Cudi, Kanye West, and Jon Bellion.</span></div>
+          <div class="pillar"><b>Faith &amp; Craft</b><span>I follow Jesus, and I write and produce every track myself from the first demo to the final mix.</span></div>
         </div>
+        <div class="all-music" style="text-align:left"><a href="#story">Watch my story →</a></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag">My Story</div>
+      <h2>Watch my story</h2>
+      <p>A few pieces of the real story, playing right here. Grief, my brother, and No More Tears.</p>
+    </div>
+    <div class="story-grid">
+      <article class="story-card">
+        <div class="preview">
+          <iframe src="https://www.instagram.com/reel/DZpfnO4Rp8G/embed/" title="London Steel on Instagram: I don't ever want there to be a last time I say his name" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3>I don&rsquo;t ever want there to be a last time I say his name.</h3>
+        <p>On grief, and on my brother.</p>
+        <div class="all-music go-link" style="text-align:left"><a href="https://www.instagram.com/reel/DZpfnO4Rp8G/" target="_blank" rel="noopener">Watch on Instagram →</a></div>
+      </article>
+      <article class="story-card">
+        <div class="preview">
+          <iframe src="https://www.youtube.com/embed/7oEc8bz1mlE" title="Omg wait, I have to tell my brother" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3>Omg wait, I have to tell my brother</h3>
+        <p>No More Tears</p>
+        <div class="all-music go-link" style="text-align:left"><a href="https://www.youtube.com/watch?v=7oEc8bz1mlE" target="_blank" rel="noopener">Watch on YouTube →</a></div>
+      </article>
+      <article class="story-card">
+        <div class="preview">
+          <iframe src="https://www.instagram.com/reel/Dgy-OtJv1GD/embed/" title="No More Tears by London Steel on Instagram" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+        <h3>No More Tears</h3>
+        <p>The song, on Instagram.</p>
+        <div class="all-music go-link" style="text-align:left"><a href="https://www.instagram.com/reel/Dgy-OtJv1GD/" target="_blank" rel="noopener">Watch on Instagram →</a></div>
+      </article>
     </div>
   </div>
 </section>
