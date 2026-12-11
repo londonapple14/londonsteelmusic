@@ -47,7 +47,10 @@
   .nav-links{display:flex;gap:28px;font-size:14px;font-weight:600}
   .nav-links a{text-decoration:none;color:var(--ink-soft)}
   .nav-links a:hover{color:var(--bronze-dark)}
-  @media(max-width:640px){.nav-links{display:none}}
+  @media(max-width:640px){
+    .nav-in{height:auto;min-height:64px;flex-wrap:wrap;padding:12px 0;row-gap:10px}
+    .nav-links{gap:16px}
+  }
 
   /* ---------- Hero ---------- */
   .hero{
@@ -294,7 +297,7 @@
     <div class="player-card">
       <iframe src="https://open.spotify.com/embed/track/4p186PMHq9FWn11GYpLUqM?utm_source=generator&theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="No More Tears by London Steel on Spotify"></iframe>
       <div class="platforms">
-        <a class="plat" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" data-app-link="spotify:track:4p186PMHq9FWn11GYpLUqM" rel="noopener"><span>Spotify<small>Stream now</small></span></a>
+        <a class="plat" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM?nd=1" target="_blank" rel="noopener"><span>Spotify<small>Stream now</small></span></a>
         <a class="plat" href="https://music.apple.com/us/album/no-more-tears-single/6774049412?uo=4" target="_blank" rel="noopener"><span>Apple Music<small>Stream now</small></span></a>
         <a class="plat" href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener"><span>YouTube<small>Watch videos</small></span></a>
       </div>
@@ -309,7 +312,7 @@
       <h2>Start with these</h2>
     </div>
     <div class="singles">
-      <a class="single featured-single" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" target="_blank" rel="noopener">
+      <a class="single featured-single" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM?nd=1" target="_blank" rel="noopener">
         <img class="cover" src="assets/no-more-tears.jpg" alt="No More Tears cover art">
         <div class="grow"><h3>No More Tears</h3><p>Featured song — out now</p></div>
         <span class="go">→</span>
@@ -360,7 +363,7 @@
       <li><span class="no">12</span><span class="name">Night and Day</span><span class="genre"></span><span class="dur">—</span></li>
     </ol>
     <div class="all-music">
-      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK" data-app-link="spotify:artist:1QKMqpWg2iIyVIx6MmWQuK" rel="noopener">Hear the full catalog on Spotify →</a>
+      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK?nd=1" target="_blank" rel="noopener">Hear the full catalog on Spotify →</a>
     </div>
   </div>
 </section>
@@ -372,34 +375,13 @@
       <a href="https://www.instagram.com/london.steel" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@london.steel" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK" data-app-link="spotify:artist:1QKMqpWg2iIyVIx6MmWQuK" rel="noopener">Spotify</a>
+      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK?nd=1" target="_blank" rel="noopener">Spotify</a>
       <a href="https://music.apple.com/us/artist/london-steel/1448738718" target="_blank" rel="noopener">Apple Music</a>
     </div>
   </div>
 </footer>
 
-<script>
-(function(){
-  var links=document.querySelectorAll('a[data-app-link]');
-  if(!links.length)return;
-  if(!(('ontouchstart' in window)||navigator.maxTouchPoints>0))return;
-  links.forEach(function(a){
-    a.addEventListener('click',function(e){
-      e.preventDefault();
-      var start=Date.now();
-      var timer=setTimeout(function(){
-        if(document.visibilityState==='visible'&&Date.now()-start<2500){
-          window.location.href=a.getAttribute('href');
-        }
-      },1200);
-      document.addEventListener('visibilitychange',function(){
-        if(document.visibilityState==='hidden')clearTimeout(timer);
-      });
-      window.location.href=a.getAttribute('data-app-link');
-    });
-  });
-})();
-</script>
+<script src="assets/in-app-links.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89a3a1affe7646ec8cc0d5b5cfed4517"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
