@@ -14,19 +14,22 @@
   *{margin:0;padding:0;box-sizing:border-box}
   body{
     font-family:'Manrope',system-ui,sans-serif;
-    background-color:#142636;
-    background-image:
-      radial-gradient(440px 260px at 96% -4%, rgba(236,224,204,.55), rgba(236,224,204,.06) 44%, transparent 70%),
-      radial-gradient(620px 380px at -12% 8%, rgba(176,198,216,.28), transparent 64%),
-      radial-gradient(520px 400px at 112% 70%, rgba(150,176,198,.22), transparent 62%),
-      radial-gradient(760px 280px at 50% -12%, rgba(126,158,186,.3), transparent 70%),
-      linear-gradient(180deg,#2c4a66 0%,#1e3852 46%,#16283c 100%);
+    min-height:100vh;
+    background-color:#1c4a72;
+    background-image:url("assets/cloud-sky.jpg");
+    background-image:image-set(
+      url("assets/cloud-sky.webp") type("image/webp"),
+      url("assets/cloud-sky.jpg") type("image/jpeg")
+    );
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center center;
     color:var(--paper);
     -webkit-font-smoothing:antialiased;
   }
   .page{max-width:640px;margin:0 auto;padding:56px 22px 40px;text-align:center}
   a{color:inherit}
-  .back{font-weight:800;font-size:14px;text-decoration:none;color:#d5e1eb}
+  .back{font-weight:800;font-size:14px;text-decoration:none;color:#f4f8fb;text-shadow:0 1px 2px rgba(8,20,36,.45)}
   .back:hover{color:var(--sun)}
   .avatar{
     width:96px;height:96px;border-radius:50%;object-fit:cover;margin:28px auto 0;display:block;
@@ -34,9 +37,9 @@
     background:linear-gradient(145deg,#f7f3ea 0%,#e8eef3 26%,#93a8ba 50%,#f7fafc 68%,#c5d2de 84%,#7d93a6 100%);
     box-shadow:0 0 0 1px rgba(255,255,255,.28), 0 16px 36px rgba(8,16,28,.48);
   }
-  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;line-height:1.05;margin-top:20px;color:#f7fafc}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;line-height:1.05;margin-top:20px;color:#f7fafc;text-shadow:0 1px 2px rgba(8,20,36,.4)}
   h1 em{font-style:italic;font-weight:400;color:var(--sun)}
-  p{margin-top:16px;font-size:16.5px;line-height:1.7;color:#d5e1eb}
+  p{margin-top:16px;font-size:16.5px;line-height:1.7;color:#f4f8fb;text-shadow:0 1px 2px rgba(8,20,36,.45)}
   .btn{
     display:inline-block;margin-top:26px;padding:14px 26px;border-radius:999px;
     background:linear-gradient(180deg,#3a5874,#2c4660);
@@ -45,9 +48,21 @@
     transition:background .15s ease, transform .15s ease;
   }
   .btn:hover{background:linear-gradient(180deg,#4a6a88,#345270);transform:translateY(-2px)}
-  footer{margin-top:44px;color:#b7c6d4;font-size:13px;line-height:1.7}
-  footer a{color:#d5e1eb;font-weight:700;text-decoration:none}
-  footer a:hover{color:var(--sun)}
+  footer{
+    position:relative;z-index:0;
+    margin-top:44px;color:#102033;font-size:13px;line-height:1.7;
+  }
+  footer::before{
+    content:"";
+    position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:min(520px,100%);height:calc(100% + 14px);border-radius:999px;
+    background:rgba(220,232,242,.32);
+    box-shadow:0 0 22px 12px rgba(220,232,242,.4);
+    pointer-events:none;
+  }
+  footer a{color:#0c1e30;font-weight:700;text-decoration:none}
+  footer a:hover{color:#071421}
+  footer a:focus-visible{outline-color:#0c1e30}
   a:focus-visible{outline:2px solid #e4d5bf;outline-offset:3px}
 </style>
 </head>

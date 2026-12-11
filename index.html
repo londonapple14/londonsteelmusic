@@ -22,15 +22,15 @@
   body{
     font-family:'Manrope',system-ui,sans-serif;
     min-height:100vh;
-    background-color:#142636;
-    background-image:
-      radial-gradient(420px 240px at 96% -2%, rgba(236,224,204,.58), rgba(236,224,204,.07) 42%, transparent 70%),
-      radial-gradient(680px 420px at -14% 4%, rgba(176,198,216,.3), transparent 64%),
-      radial-gradient(560px 460px at 114% 46%, rgba(150,176,198,.24), transparent 62%),
-      radial-gradient(820px 300px at 48% -14%, rgba(126,158,186,.34), transparent 70%),
-      radial-gradient(540px 380px at 6% 112%, rgba(12,28,44,.5), transparent 60%),
-      radial-gradient(460px 320px at 100% 104%, rgba(98,128,154,.2), transparent 64%),
-      linear-gradient(180deg,#2c4a66 0%,#1e3852 40%,#16283c 100%);
+    background-color:#1c4a72;
+    background-image:url("assets/cloud-sky.jpg");
+    background-image:image-set(
+      url("assets/cloud-sky.webp") type("image/webp"),
+      url("assets/cloud-sky.jpg") type("image/jpeg")
+    );
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center center;
     color:var(--paper);
     -webkit-font-smoothing:antialiased;
   }
@@ -47,6 +47,7 @@
   h1{
     font-family:'Fraunces',serif;font-weight:600;
     font-size:37px;letter-spacing:.01em;margin-top:18px;color:#f7fafc;
+    text-shadow:0 1px 2px rgba(8,20,36,.4);
   }
   .bio{
     margin:10px auto 0;max-width:32em;
@@ -55,7 +56,7 @@
   .socials{
     display:flex;justify-content:center;gap:24px;margin-top:22px;
   }
-  .socials a{color:var(--paper);display:inline-flex;transition:color .15s ease, transform .15s ease}
+  .socials a{color:var(--paper);display:inline-flex;filter:drop-shadow(0 1px 1px rgba(8,20,36,.4));transition:color .15s ease, transform .15s ease}
   .socials a:hover{color:var(--sun);transform:translateY(-2px)}
   .socials svg{width:27px;height:27px;display:block}
 
@@ -117,14 +118,14 @@
   .song-panel.open{max-height:430px;opacity:1;margin-top:9px}
   .plat-row{
     display:flex;align-items:center;justify-content:center;min-height:50px;
-    padding:11px 18px;border-radius:999px;background:rgba(231,238,244,.08);
+    padding:11px 18px;border-radius:999px;background:rgba(14,32,52,.46);
     border:1px solid rgba(197,210,222,.48);color:var(--paper);
     font-weight:700;font-size:15px;text-decoration:none;
     box-shadow:inset 0 1px 0 rgba(255,255,255,.14);
     transition:background .15s ease,border-color .15s ease, box-shadow .15s ease;
   }
   .plat-row:hover{
-    background:rgba(231,238,244,.16);
+    background:rgba(14,32,52,.6);
     border-color:#e4d5bf;
     box-shadow:inset 0 1px 0 rgba(255,255,255,.28), 0 0 0 1px rgba(228,213,191,.22);
   }
@@ -132,9 +133,21 @@
   .all-music-row{text-align:center;margin-top:2px}
   .all-music-row a{color:#d5e1eb;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid #c5d2de;padding-bottom:2px}
   .all-music-row a:hover{color:#e4d5bf;border-bottom-color:#e4d5bf}
-  footer{margin-top:34px;color:#b7c6d4;font-size:13px;line-height:1.7}
-  footer a{color:#d5e1eb;font-weight:700;text-decoration:none}
-  footer a:hover{color:var(--sun)}
+  footer{
+    position:relative;z-index:0;
+    margin-top:34px;color:#102033;font-size:13px;line-height:1.7;
+  }
+  footer::before{
+    content:"";
+    position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:min(480px,100%);height:calc(100% + 14px);border-radius:999px;
+    background:rgba(220,232,242,.32);
+    box-shadow:0 0 22px 12px rgba(220,232,242,.4);
+    pointer-events:none;
+  }
+  footer a{color:#0c1e30;font-weight:700;text-decoration:none}
+  footer a:hover{color:#071421}
+  footer a:focus-visible{outline-color:#0c1e30}
   a:focus-visible, button:focus-visible{
     outline:2px solid #e4d5bf;
     outline-offset:3px;
