@@ -47,7 +47,10 @@
   .nav-links{display:flex;gap:28px;font-size:14px;font-weight:600}
   .nav-links a{text-decoration:none;color:var(--ink-soft)}
   .nav-links a:hover{color:var(--bronze-dark)}
-  @media(max-width:640px){.nav-links{display:none}}
+  @media(max-width:640px){
+    .nav-in{height:auto;min-height:64px;flex-wrap:wrap;padding:12px 0;row-gap:10px}
+    .nav-links{gap:16px}
+  }
 
   /* ---------- Hero ---------- */
   .hero{
@@ -366,12 +369,13 @@
       <a href="https://www.instagram.com/london.steel" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.tiktok.com/@london.steel" target="_blank" rel="noopener">TikTok</a>
       <a href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK?nd=1" target="_blank" rel="noopener">Spotify</a>
       <a href="https://music.apple.com/us/artist/london-steel/1448738718" target="_blank" rel="noopener">Apple Music</a>
     </div>
   </div>
 </footer>
 
+<script src="assets/in-app-links.js"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "89a3a1affe7646ec8cc0d5b5cfed4517"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
