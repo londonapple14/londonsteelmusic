@@ -3,158 +3,73 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>London Steel — Official Site | Music, Faith & Family</title>
-<meta name="description" content="London Steel is a New York City singer, songwriter and producer. Husband, future girl dad, and Jesus follower making music. Listen to No More Tears, streaming everywhere.">
+<title>London Steel | Official Site</title>
+<meta name="description" content="London Steel is a New York City singer, songwriter, and producer. Honest songs for people walking through grief, loss, and faith. Listen to No More Tears.">
 <link rel="icon" href="assets/profile.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#232d1c;
-    --cream:#f9f7ee;
-    --bronze:#71873f;
-    --bronze-dark:#57682e;
-    --sun:#e6c877;
-    --paper:#f5f3e6;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{
-    font-family:'Manrope',system-ui,sans-serif;
-    min-height:100vh;
-    background:
-      radial-gradient(900px 480px at 85% -10%, rgba(230,200,119,.20), transparent 60%),
-      radial-gradient(700px 500px at 0% 110%, rgba(113,135,63,.35), transparent 55%),
-      linear-gradient(165deg,#2a3a20 0%,#141f0e 75%);
-    color:var(--paper);
-    -webkit-font-smoothing:antialiased;
-  }
-  .page{max-width:480px;margin:0 auto;padding:40px 22px 34px;text-align:center}
-
-  .avatar{
-    width:108px;height:108px;border-radius:50%;object-fit:cover;
-    border:3px solid var(--sun);
-    box-shadow:0 14px 34px rgba(0,0,0,.45);
-  }
-  h1{
-    font-family:'Fraunces',serif;font-weight:600;
-    font-size:37px;letter-spacing:.01em;margin-top:18px;color:#fff;
-  }
-  .bio{
-    margin:10px auto 0;max-width:32em;
-    font-size:16.5px;font-weight:500;line-height:1.55;color:#e9ead9;
-  }
-  .socials{
-    display:flex;justify-content:center;gap:24px;margin-top:22px;
-  }
-  .socials a{color:var(--paper);display:inline-flex;transition:color .15s ease, transform .15s ease}
-  .socials a:hover{color:var(--sun);transform:translateY(-2px)}
-  .socials svg{width:27px;height:27px;display:block}
-
-  .links{margin-top:30px;display:grid;gap:13px}
-  .link-btn{
-    position:relative;display:flex;align-items:center;justify-content:center;
-    min-height:60px;padding:14px 52px;border-radius:999px;
-    background:var(--cream);color:var(--ink);
-    font-weight:800;font-size:16.5px;text-decoration:none;
-    box-shadow:0 8px 22px rgba(0,0,0,.30);
-    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
-  }
-  .link-btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.38);background:#fff}
-  .link-btn .thumb{
-    position:absolute;left:8px;top:50%;transform:translateY(-50%);
-    width:44px;height:44px;border-radius:50%;object-fit:cover;
-  }
-  .link-btn small{
-    display:block;font-weight:600;font-size:12.5px;color:#5c6650;margin-top:1px;
-  }
-  .link-btn.featured{
-    background:linear-gradient(150deg,#e9cf8a,var(--sun) 55%,#d9b95f);
-    color:#221d08;
-  }
-  .link-btn.featured small{color:#5d4c14}
-  .free-tag{
-    position:absolute;right:14px;top:50%;transform:translateY(-50%);
-    font-size:10.5px;font-weight:800;letter-spacing:.16em;
-    background:#141f0e;color:var(--sun);border-radius:999px;padding:5px 10px;
-  }
-  button.link-btn{font-family:inherit;border:0;cursor:pointer;width:100%}
-  .link-btn .thumb.sq{border-radius:13px}
-  .link-btn .chev{position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:15px;transition:transform .25s ease}
-  .song-btn[aria-expanded="true"] .chev{transform:translateY(-50%) rotate(180deg)}
-  .song-panel{display:grid;gap:9px;overflow:hidden;max-height:0;opacity:0;margin-top:0;transition:max-height .35s ease,opacity .3s ease,margin-top .35s ease}
-  .song-panel.open{max-height:430px;opacity:1;margin-top:9px}
-  .plat-row{
-    display:flex;align-items:center;justify-content:center;min-height:50px;
-    padding:11px 18px;border-radius:999px;background:rgba(249,247,238,.10);
-    border:1px solid rgba(230,200,119,.35);color:var(--paper);
-    font-weight:700;font-size:15px;text-decoration:none;
-    transition:background .15s ease,border-color .15s ease;
-  }
-  .plat-row:hover{background:rgba(249,247,238,.18);border-color:var(--sun)}
-  .plat-row.more{border-style:dashed;color:#dde2c8}
-  .all-music-row{text-align:center;margin-top:2px}
-  .all-music-row a{color:#dde2c8;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid var(--bronze);padding-bottom:2px}
-  footer{margin-top:34px;color:#aebba0;font-size:13px;line-height:1.7}
-  footer a{color:#dde2c8;font-weight:700;text-decoration:none}
-  footer a:hover{color:var(--sun)}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-  <main class="page">
-    <img class="avatar" src="assets/profile.jpg" alt="London Steel">
-    <h1>London Steel</h1>
-    <p class="bio">Just a husband, future girl dad, and Jesus follower making music 🎶</p>
-
-    <div class="socials">
-      <a href="https://www.instagram.com/london.steel" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor" stroke="none"/></svg>
-      </a>
-      <a href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener" aria-label="YouTube">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.1 7.2a2.8 2.8 0 0 0-2-2C18.4 4.8 12 4.8 12 4.8s-6.4 0-8.1.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.5 12 29 29 0 0 0 1.9 16.8a2.8 2.8 0 0 0 2 2c1.7.4 8.1.4 8.1.4s6.4 0 8.1-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .4-4.8 29 29 0 0 0-.4-4.8zM9.9 15.1V8.9L15.3 12z"/></svg>
-      </a>
-      <a href="https://www.tiktok.com/@london.steel" target="_blank" rel="noopener" aria-label="TikTok">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-      </a>
-      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK" data-app-link="spotify:artist:1QKMqpWg2iIyVIx6MmWQuK" rel="noopener" aria-label="Spotify">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9.2"/><path d="M8.2 10.2c2.5-.7 5.2-.5 7.5.7M8.4 13c2.1-.6 4.3-.4 6.2.6M8.6 15.7c1.7-.4 3.4-.3 4.9.5"/></svg>
-      </a>
-      <a href="https://music.apple.com/us/artist/london-steel/1448738718" target="_blank" rel="noopener" aria-label="Apple Music">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
-      </a>
+<a class="skip" href="#listen">Skip to No More Tears</a>
+<header class="site-header">
+  <div class="wrap-wide header-in">
+    <a class="brand" href="index.html">London Steel</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html#listen">Listen to No More Tears</a>
+      <a href="music.html">Music</a>
+      <a href="about.html">About London</a>
+      <a href="collabs.html">Contact / Collabs</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <div class="who">
+      <img src="assets/profile.jpg" alt="Portrait of London Steel" width="96" height="96">
+      <div>
+        <h1>London Steel</h1>
+        <p>Singer, songwriter, and producer in New York City. Songs for grief, faith, and heaven.</p>
+      </div>
     </div>
 
-    <div class="links">
-      <div class="song-wrap">
-        <button class="link-btn featured song-btn" id="songToggle" aria-expanded="false" aria-controls="songPanel" type="button">
-          <img class="thumb sq" src="assets/no-more-tears.jpg" alt="No More Tears cover art">
-          <span>No More Tears<small>Out now — tap to listen</small></span>
-          <span class="chev">▾</span>
-        </button>
-        <div class="song-panel" id="songPanel">
-          <a class="plat-row" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" data-app-link="spotify:track:4p186PMHq9FWn11GYpLUqM" rel="noopener">Spotify</a>
-          <a class="plat-row" href="https://music.apple.com/us/album/no-more-tears-single/6774049412?uo=4" target="_blank" rel="noopener">Apple Music</a>
-          <a class="plat-row" href="https://music.apple.com/us/album/no-more-tears-single/6774049412?uo=4&amp;app=itunes&amp;at=1001lry3&amp;ct=dashboard" target="_blank" rel="noopener">iTunes</a>
-          <a class="plat-row more" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" target="_blank" rel="noopener">More platforms</a>
-          <div class="all-music-row"><a href="music.html">All my music →</a></div>
+    <section id="listen">
+      <div class="song-head">
+        <img src="assets/no-more-tears.jpg" alt="No More Tears cover art" width="92" height="92">
+        <div>
+          <h2>No More Tears</h2>
+          <p class="lede">For anyone walking through grief, and for anyone holding onto faith.</p>
         </div>
       </div>
-      <a class="link-btn" href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener">
-        <span>Watch<small>Videos and reels on YouTube</small></span>
-      </a>
-      <a class="link-btn" href="about.html">
-        <span>About<small>The man behind the music</small></span>
-      </a>
-      <a class="link-btn" href="collabs.html">
-        <span>Collabs<small>Work with London</small></span>
-      </a>
-    </div>
-
-    <footer>
-      <a href="mailto:london@officiallondonsteel.com">london@officiallondonsteel.com</a><br>
-      © 2026 London Steel · officiallondonsteel.com · New York City
-    </footer>
-  </main>
+      <div class="actions streams">
+        <a class="btn" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" data-app-link="spotify:track:4p186PMHq9FWn11GYpLUqM" rel="noopener">Listen on Spotify</a>
+        <a class="btn" href="https://music.apple.com/us/album/no-more-tears-single/6774049412?uo=4" target="_blank" rel="noopener">Listen on Apple Music</a>
+        <a class="btn" href="https://www.youtube.com/watch?v=7oEc8bz1mlE" target="_blank" rel="noopener">Watch on YouTube</a>
+        <a class="btn" href="https://music.apple.com/us/album/no-more-tears-single/6774049412?uo=4&amp;app=itunes&amp;at=1001lry3&amp;ct=dashboard" target="_blank" rel="noopener">Listen on iTunes</a>
+        <a class="btn" href="https://open.spotify.com/track/4p186PMHq9FWn11GYpLUqM" target="_blank" rel="noopener">More platforms</a>
+      </div>
+      <div class="actions pages section-gap">
+        <a class="btn" href="music.html">Music</a>
+        <a class="btn" href="about.html">About London</a>
+        <a class="btn" href="collabs.html">Contact / Collabs</a>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="footer-email" href="mailto:london@officiallondonsteel.com">london@officiallondonsteel.com</a>
+    <nav class="footer-links" aria-label="Social">
+      <a href="https://www.instagram.com/london.steel" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.youtube.com/channel/UCf0OCmieMfNYlbJN-_Sq3FQ" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.tiktok.com/@london.steel" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://open.spotify.com/artist/1QKMqpWg2iIyVIx6MmWQuK" data-app-link="spotify:artist:1QKMqpWg2iIyVIx6MmWQuK" rel="noopener">Spotify</a>
+      <a href="https://music.apple.com/us/artist/london-steel/1448738718" target="_blank" rel="noopener">Apple Music</a>
+    </nav>
+    <p>© 2026 London Steel. officiallondonsteel.com. New York City.</p>
+  </div>
+</footer>
 <script>
 (function(){
   var links=document.querySelectorAll('a[data-app-link]');
@@ -174,17 +89,6 @@
       });
       window.location.href=a.getAttribute('data-app-link');
     });
-  });
-})();
-</script>
-<script>
-(function(){
-  var btn=document.getElementById('songToggle');
-  var panel=document.getElementById('songPanel');
-  if(!btn||!panel)return;
-  btn.addEventListener('click',function(){
-    var open=panel.classList.toggle('open');
-    btn.setAttribute('aria-expanded',open?'true':'false');
   });
 })();
 </script>
